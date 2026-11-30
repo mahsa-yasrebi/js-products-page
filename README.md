@@ -10,9 +10,10 @@ A simple product page built with HTML, CSS, and JavaScript.
 - Interactive category buttons
 
 ## Technologies
+- JavaScript
 - HTML
 - CSS
-- JavaScript
+
 
 ## Project Structure
 - `index.html` - Main HTML structure
